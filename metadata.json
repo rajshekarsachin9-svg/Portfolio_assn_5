@@ -1,0 +1,6 @@
+{
+  "name": "ClearLedger — Personal Expense Tracker",
+  "description": "A clean personal expense tracker and budget ledger with full CRUD management, category analytics, and CSV export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
